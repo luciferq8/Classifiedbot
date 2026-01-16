@@ -21,7 +21,7 @@ const {
   TextInputBuilder,
   TextInputStyle
 } = require('discord.js');
-const db = require('quick.db');
+const db = require('node-json-db');
 const ms = require('ms');
 
 const client = new Client({
